@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T23:39:03.682399+00:00",
+  "title": "Design System: Warforged5e",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "displayName": "Ground",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0029 271.0)",
+          "oklch(26% 0.0046 271.0)",
+          "oklch(38% 0.0059 271.0)",
+          "oklch(49% 0.0064 271.0)",
+          "oklch(61% 0.0060 271.0)",
+          "oklch(72% 0.0049 271.0)",
+          "oklch(84% 0.0031 271.0)",
+          "oklch(95% 0.0010 271.0)"
+        ]
+      },
+      "panel": {
+        "displayName": "Panel",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0045 276.6)",
+          "oklch(26% 0.0072 276.6)",
+          "oklch(38% 0.0091 276.6)",
+          "oklch(49% 0.0098 276.6)",
+          "oklch(61% 0.0092 276.6)",
+          "oklch(72% 0.0076 276.6)",
+          "oklch(84% 0.0047 276.6)",
+          "oklch(95% 0.0015 276.6)"
+        ]
+      },
+      "raised": {
+        "displayName": "Raised",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0051 278.1)",
+          "oklch(26% 0.0082 278.1)",
+          "oklch(38% 0.0105 278.1)",
+          "oklch(49% 0.0113 278.1)",
+          "oklch(61% 0.0106 278.1)",
+          "oklch(72% 0.0087 278.1)",
+          "oklch(84% 0.0055 278.1)",
+          "oklch(95% 0.0018 278.1)"
+        ]
+      },
+      "well": {
+        "displayName": "Field well",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0037 274.5)",
+          "oklch(26% 0.0060 274.5)",
+          "oklch(38% 0.0076 274.5)",
+          "oklch(49% 0.0082 274.5)",
+          "oklch(61% 0.0077 274.5)",
+          "oklch(72% 0.0063 274.5)",
+          "oklch(84% 0.0039 274.5)",
+          "oklch(95% 0.0013 274.5)"
+        ]
+      },
+      "ink": {
+        "displayName": "Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0054 79.8)",
+          "oklch(26% 0.0087 79.8)",
+          "oklch(38% 0.0111 79.8)",
+          "oklch(49% 0.0119 79.8)",
+          "oklch(61% 0.0112 79.8)",
+          "oklch(72% 0.0092 79.8)",
+          "oklch(84% 0.0058 79.8)",
+          "oklch(95% 0.0019 79.8)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0033 67.7)",
+          "oklch(26% 0.0053 67.7)",
+          "oklch(38% 0.0067 67.7)",
+          "oklch(49% 0.0072 67.7)",
+          "oklch(61% 0.0068 67.7)",
+          "oklch(72% 0.0056 67.7)",
+          "oklch(84% 0.0035 67.7)",
+          "oklch(95% 0.0011 67.7)"
+        ]
+      },
+      "subtle": {
+        "displayName": "Subtle",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0012 345.2)",
+          "oklch(26% 0.0020 345.2)",
+          "oklch(38% 0.0025 345.2)",
+          "oklch(49% 0.0027 345.2)",
+          "oklch(61% 0.0025 345.2)",
+          "oklch(72% 0.0021 345.2)",
+          "oklch(84% 0.0013 345.2)",
+          "oklch(95% 0.0004 345.2)"
+        ]
+      },
+      "edge": {
+        "displayName": "Panel edge",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0024 301.2)",
+          "oklch(26% 0.0039 301.2)",
+          "oklch(38% 0.0050 301.2)",
+          "oklch(49% 0.0053 301.2)",
+          "oklch(61% 0.0050 301.2)",
+          "oklch(72% 0.0041 301.2)",
+          "oklch(84% 0.0026 301.2)",
+          "oklch(95% 0.0008 301.2)"
+        ]
+      },
+      "faint": {
+        "displayName": "Divider",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0032 286.0)",
+          "oklch(26% 0.0052 286.0)",
+          "oklch(38% 0.0066 286.0)",
+          "oklch(49% 0.0071 286.0)",
+          "oklch(61% 0.0067 286.0)",
+          "oklch(72% 0.0055 286.0)",
+          "oklch(84% 0.0034 286.0)",
+          "oklch(95% 0.0011 286.0)"
+        ]
+      },
+      "metal": {
+        "displayName": "Bronze border",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0113 74.2)",
+          "oklch(26% 0.0182 74.2)",
+          "oklch(38% 0.0232 74.2)",
+          "oklch(49% 0.0249 74.2)",
+          "oklch(61% 0.0235 74.2)",
+          "oklch(72% 0.0192 74.2)",
+          "oklch(84% 0.0120 74.2)",
+          "oklch(95% 0.0039 74.2)"
+        ]
+      },
+      "gold": {
+        "displayName": "Gold",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0459 78.8)",
+          "oklch(26% 0.0736 78.8)",
+          "oklch(38% 0.0939 78.8)",
+          "oklch(49% 0.1010 78.8)",
+          "oklch(61% 0.0950 78.8)",
+          "oklch(72% 0.0778 78.8)",
+          "oklch(84% 0.0487 78.8)",
+          "oklch(95% 0.0158 78.8)"
+        ]
+      },
+      "on": {
+        "displayName": "Active row",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0104 66.7)",
+          "oklch(26% 0.0166 66.7)",
+          "oklch(38% 0.0212 66.7)",
+          "oklch(49% 0.0228 66.7)",
+          "oklch(61% 0.0215 66.7)",
+          "oklch(72% 0.0176 66.7)",
+          "oklch(84% 0.0110 66.7)",
+          "oklch(95% 0.0036 66.7)"
+        ]
+      },
+      "ring": {
+        "displayName": "Bronze ring",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0432 73.8)",
+          "oklch(26% 0.0694 73.8)",
+          "oklch(38% 0.0885 73.8)",
+          "oklch(49% 0.0952 73.8)",
+          "oklch(61% 0.0896 73.8)",
+          "oklch(72% 0.0734 73.8)",
+          "oklch(84% 0.0459 73.8)",
+          "oklch(95% 0.0149 73.8)"
+        ]
+      },
+      "emerald": {
+        "displayName": "Emerald",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0451 160.0)",
+          "oklch(26% 0.0723 160.0)",
+          "oklch(38% 0.0923 160.0)",
+          "oklch(49% 0.0992 160.0)",
+          "oklch(61% 0.0934 160.0)",
+          "oklch(72% 0.0765 160.0)",
+          "oklch(84% 0.0478 160.0)",
+          "oklch(95% 0.0155 160.0)"
+        ]
+      },
+      "crimson": {
+        "displayName": "Crimson",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0706 25.8)",
+          "oklch(26% 0.1134 25.8)",
+          "oklch(38% 0.1446 25.8)",
+          "oklch(49% 0.1555 25.8)",
+          "oklch(61% 0.1464 25.8)",
+          "oklch(72% 0.1199 25.8)",
+          "oklch(84% 0.0749 25.8)",
+          "oklch(95% 0.0243 25.8)"
+        ]
+      },
+      "saffron": {
+        "displayName": "Saffron",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0579 70.9)",
+          "oklch(26% 0.0929 70.9)",
+          "oklch(38% 0.1186 70.9)",
+          "oklch(49% 0.1274 70.9)",
+          "oklch(61% 0.1200 70.9)",
+          "oklch(72% 0.0982 70.9)",
+          "oklch(84% 0.0614 70.9)",
+          "oklch(95% 0.0199 70.9)"
+        ]
+      },
+      "violet": {
+        "displayName": "Violet",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0546 302.0)",
+          "oklch(26% 0.0877 302.0)",
+          "oklch(38% 0.1118 302.0)",
+          "oklch(49% 0.1202 302.0)",
+          "oklch(61% 0.1132 302.0)",
+          "oklch(72% 0.0927 302.0)",
+          "oklch(84% 0.0580 302.0)",
+          "oklch(95% 0.0188 302.0)"
+        ]
+      },
+      "blue": {
+        "displayName": "Blue",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0389 247.4)",
+          "oklch(26% 0.0625 247.4)",
+          "oklch(38% 0.0797 247.4)",
+          "oklch(49% 0.0856 247.4)",
+          "oklch(61% 0.0806 247.4)",
+          "oklch(72% 0.0660 247.4)",
+          "oklch(84% 0.0413 247.4)",
+          "oklch(95% 0.0134 247.4)"
+        ]
+      },
+      "day-bg": {
+        "displayName": "Day Ground",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0071 86.4)",
+          "oklch(26% 0.0114 86.4)",
+          "oklch(38% 0.0146 86.4)",
+          "oklch(49% 0.0157 86.4)",
+          "oklch(61% 0.0148 86.4)",
+          "oklch(72% 0.0121 86.4)",
+          "oklch(84% 0.0076 86.4)",
+          "oklch(95% 0.0025 86.4)"
+        ]
+      },
+      "day-panel": {
+        "displayName": "Day Panel",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0050 89.7)",
+          "oklch(26% 0.0080 89.7)",
+          "oklch(38% 0.0103 89.7)",
+          "oklch(49% 0.0110 89.7)",
+          "oklch(61% 0.0104 89.7)",
+          "oklch(72% 0.0085 89.7)",
+          "oklch(84% 0.0053 89.7)",
+          "oklch(95% 0.0017 89.7)"
+        ]
+      },
+      "day-raised": {
+        "displayName": "Day Raised",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0031 88.6)",
+          "oklch(26% 0.0050 88.6)",
+          "oklch(38% 0.0064 88.6)",
+          "oklch(49% 0.0069 88.6)",
+          "oklch(61% 0.0065 88.6)",
+          "oklch(72% 0.0053 88.6)",
+          "oklch(84% 0.0033 88.6)",
+          "oklch(95% 0.0011 88.6)"
+        ]
+      },
+      "day-well": {
+        "displayName": "Day Field well",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0063 88.7)",
+          "oklch(26% 0.0102 88.7)",
+          "oklch(38% 0.0130 88.7)",
+          "oklch(49% 0.0140 88.7)",
+          "oklch(61% 0.0132 88.7)",
+          "oklch(72% 0.0108 88.7)",
+          "oklch(84% 0.0067 88.7)",
+          "oklch(95% 0.0022 88.7)"
+        ]
+      },
+      "day-ink": {
+        "displayName": "Day Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0048 48.3)",
+          "oklch(26% 0.0078 48.3)",
+          "oklch(38% 0.0099 48.3)",
+          "oklch(49% 0.0107 48.3)",
+          "oklch(61% 0.0101 48.3)",
+          "oklch(72% 0.0082 48.3)",
+          "oklch(84% 0.0051 48.3)",
+          "oklch(95% 0.0017 48.3)"
+        ]
+      },
+      "day-muted": {
+        "displayName": "Day Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0059 54.3)",
+          "oklch(26% 0.0095 54.3)",
+          "oklch(38% 0.0121 54.3)",
+          "oklch(49% 0.0130 54.3)",
+          "oklch(61% 0.0123 54.3)",
+          "oklch(72% 0.0100 54.3)",
+          "oklch(84% 0.0063 54.3)",
+          "oklch(95% 0.0020 54.3)"
+        ]
+      },
+      "day-subtle": {
+        "displayName": "Day Subtle",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0059 63.2)",
+          "oklch(26% 0.0094 63.2)",
+          "oklch(38% 0.0120 63.2)",
+          "oklch(49% 0.0129 63.2)",
+          "oklch(61% 0.0122 63.2)",
+          "oklch(72% 0.0100 63.2)",
+          "oklch(84% 0.0062 63.2)",
+          "oklch(95% 0.0020 63.2)"
+        ]
+      },
+      "day-edge": {
+        "displayName": "Day Panel edge",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0102 83.3)",
+          "oklch(26% 0.0163 83.3)",
+          "oklch(38% 0.0208 83.3)",
+          "oklch(49% 0.0224 83.3)",
+          "oklch(61% 0.0211 83.3)",
+          "oklch(72% 0.0173 83.3)",
+          "oklch(84% 0.0108 83.3)",
+          "oklch(95% 0.0035 83.3)"
+        ]
+      },
+      "day-faint": {
+        "displayName": "Day Divider",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0085 86.2)",
+          "oklch(26% 0.0136 86.2)",
+          "oklch(38% 0.0174 86.2)",
+          "oklch(49% 0.0187 86.2)",
+          "oklch(61% 0.0176 86.2)",
+          "oklch(72% 0.0144 86.2)",
+          "oklch(84% 0.0090 86.2)",
+          "oklch(95% 0.0029 86.2)"
+        ]
+      },
+      "day-metal": {
+        "displayName": "Day Bronze border",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0230 77.1)",
+          "oklch(26% 0.0370 77.1)",
+          "oklch(38% 0.0472 77.1)",
+          "oklch(49% 0.0507 77.1)",
+          "oklch(61% 0.0477 77.1)",
+          "oklch(72% 0.0391 77.1)",
+          "oklch(84% 0.0244 77.1)",
+          "oklch(95% 0.0079 77.1)"
+        ]
+      },
+      "day-gold": {
+        "displayName": "Day Gold",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0450 67.3)",
+          "oklch(26% 0.0722 67.3)",
+          "oklch(38% 0.0921 67.3)",
+          "oklch(49% 0.0990 67.3)",
+          "oklch(61% 0.0932 67.3)",
+          "oklch(72% 0.0764 67.3)",
+          "oklch(84% 0.0477 67.3)",
+          "oklch(95% 0.0155 67.3)"
+        ]
+      },
+      "day-on": {
+        "displayName": "Day Active row",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0257 88.2)",
+          "oklch(26% 0.0412 88.2)",
+          "oklch(38% 0.0525 88.2)",
+          "oklch(49% 0.0565 88.2)",
+          "oklch(61% 0.0532 88.2)",
+          "oklch(72% 0.0435 88.2)",
+          "oklch(84% 0.0272 88.2)",
+          "oklch(95% 0.0088 88.2)"
+        ]
+      },
+      "day-ring": {
+        "displayName": "Day Bronze ring",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0453 67.1)",
+          "oklch(26% 0.0727 67.1)",
+          "oklch(38% 0.0927 67.1)",
+          "oklch(49% 0.0996 67.1)",
+          "oklch(61% 0.0938 67.1)",
+          "oklch(72% 0.0768 67.1)",
+          "oklch(84% 0.0480 67.1)",
+          "oklch(95% 0.0156 67.1)"
+        ]
+      },
+      "day-emerald": {
+        "displayName": "Day Emerald",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0413 163.2)",
+          "oklch(26% 0.0663 163.2)",
+          "oklch(38% 0.0846 163.2)",
+          "oklch(49% 0.0910 163.2)",
+          "oklch(61% 0.0856 163.2)",
+          "oklch(72% 0.0701 163.2)",
+          "oklch(84% 0.0438 163.2)",
+          "oklch(95% 0.0142 163.2)"
+        ]
+      },
+      "day-crimson": {
+        "displayName": "Day Crimson",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0749 25.8)",
+          "oklch(26% 0.1203 25.8)",
+          "oklch(38% 0.1535 25.8)",
+          "oklch(49% 0.1650 25.8)",
+          "oklch(61% 0.1553 25.8)",
+          "oklch(72% 0.1272 25.8)",
+          "oklch(84% 0.0795 25.8)",
+          "oklch(95% 0.0258 25.8)"
+        ]
+      },
+      "day-saffron": {
+        "displayName": "Day Saffron",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0543 58.1)",
+          "oklch(26% 0.0872 58.1)",
+          "oklch(38% 0.1113 58.1)",
+          "oklch(49% 0.1196 58.1)",
+          "oklch(61% 0.1126 58.1)",
+          "oklch(72% 0.0922 58.1)",
+          "oklch(84% 0.0577 58.1)",
+          "oklch(95% 0.0187 58.1)"
+        ]
+      },
+      "day-violet": {
+        "displayName": "Day Violet",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0741 303.9)",
+          "oklch(26% 0.1190 303.9)",
+          "oklch(38% 0.1518 303.9)",
+          "oklch(49% 0.1632 303.9)",
+          "oklch(61% 0.1536 303.9)",
+          "oklch(72% 0.1258 303.9)",
+          "oklch(84% 0.0786 303.9)",
+          "oklch(95% 0.0255 303.9)"
+        ]
+      },
+      "day-blue": {
+        "displayName": "Day Blue",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0501 250.7)",
+          "oklch(26% 0.0805 250.7)",
+          "oklch(38% 0.1026 250.7)",
+          "oklch(49% 0.1103 250.7)",
+          "oklch(61% 0.1039 250.7)",
+          "oklch(72% 0.0851 250.7)",
+          "oklch(84% 0.0532 250.7)",
+          "oklch(95% 0.0173 250.7)"
+        ]
+      },
+      "turn-ink": {
+        "displayName": "Turn Ink",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0143 67.4)",
+          "oklch(26% 0.0230 67.4)",
+          "oklch(38% 0.0294 67.4)",
+          "oklch(49% 0.0316 67.4)",
+          "oklch(61% 0.0297 67.4)",
+          "oklch(72% 0.0243 67.4)",
+          "oklch(84% 0.0152 67.4)",
+          "oklch(95% 0.0049 67.4)"
+        ]
+      },
+      "harm": {
+        "displayName": "Harm",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0618 26.5)",
+          "oklch(26% 0.0993 26.5)",
+          "oklch(38% 0.1266 26.5)",
+          "oklch(49% 0.1361 26.5)",
+          "oklch(61% 0.1281 26.5)",
+          "oklch(72% 0.1049 26.5)",
+          "oklch(84% 0.0656 26.5)",
+          "oklch(95% 0.0213 26.5)"
+        ]
+      },
+      "heal": {
+        "displayName": "Heal",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0371 160.7)",
+          "oklch(26% 0.0596 160.7)",
+          "oklch(38% 0.0760 160.7)",
+          "oklch(49% 0.0817 160.7)",
+          "oklch(61% 0.0769 160.7)",
+          "oklch(72% 0.0630 160.7)",
+          "oklch(84% 0.0394 160.7)",
+          "oklch(95% 0.0128 160.7)"
+        ]
+      },
+      "heal-ink": {
+        "displayName": "Heal Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0067 151.8)",
+          "oklch(26% 0.0108 151.8)",
+          "oklch(38% 0.0138 151.8)",
+          "oklch(49% 0.0148 151.8)",
+          "oklch(61% 0.0140 151.8)",
+          "oklch(72% 0.0114 151.8)",
+          "oklch(84% 0.0071 151.8)",
+          "oklch(95% 0.0023 151.8)"
+        ]
+      },
+      "harm-ink": {
+        "displayName": "Harm Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0036 36.6)",
+          "oklch(26% 0.0058 36.6)",
+          "oklch(38% 0.0074 36.6)",
+          "oklch(49% 0.0080 36.6)",
+          "oklch(61% 0.0075 36.6)",
+          "oklch(72% 0.0061 36.6)",
+          "oklch(84% 0.0038 36.6)",
+          "oklch(95% 0.0012 36.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Encounter title"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel headings"
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Wordmark"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Combatant names"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Rules and controls"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column names and ability abbreviations"
+      }
+    },
+    "shadows": [
+      {
+        "name": "Encounter title",
+        "value": "0 2px 8px #07060880",
+        "purpose": "Text shadow over the scene."
+      },
+      {
+        "name": "Spotlight",
+        "value": "0 3px 11px #0b0807",
+        "purpose": "Text shadow on the player display."
+      }
+    ],
+    "motion": [
+      {
+        "name": "Controls",
+        "value": "150ms ease",
+        "purpose": "Transition color, fill and border."
+      },
+      {
+        "name": "Turn",
+        "value": "520ms ease-out",
+        "purpose": "Settle the portrait ring."
+      },
+      {
+        "name": "Roll",
+        "value": "320ms ease-out",
+        "purpose": "Settle the roll result."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "Minimum wide",
+        "value": "1650px"
+      },
+      {
+        "name": "Compact desktop",
+        "value": "1300px"
+      },
+      {
+        "name": "Narrow desktop",
+        "value": "1120px"
+      },
+      {
+        "name": "Sheet dialog",
+        "value": "960px"
+      },
+      {
+        "name": "Stacked player display",
+        "value": "730px"
+      },
+      {
+        "name": "Mobile roster",
+        "value": "670px"
+      },
+      {
+        "name": "Compact navigation",
+        "value": "500px"
+      },
+      {
+        "name": "Small phone",
+        "value": "370px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Advance turn",
+      "kind": "button",
+      "description": "Advance initiative.",
+      "refersTo": "button-turn",
+      "html": "<button type=\"button\" class=\"ds-ui\">Next turn <svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.75\"><path d=\"m6 17 5-5-5-5\" /><path d=\"m13 17 5-5-5-5\" /></svg></button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{min-height:39px;padding:0 15px;white-space:nowrap;font-size:.96rem;border:1px solid var(--edge,#39383b);background-color:var(--raised,#222329)}.ds-ui,.ds-ui:enabled:hover{min-height:46px;padding:0 22px;font-size:1.1rem;gap:15px;background:linear-gradient(170deg,#f5d397,#e1ab5c);color:#291c0e;font-weight:700;border-color:#fedda0}.ds-ui:enabled:hover{filter:brightness(1.08)}.ds-ui:enabled:active{filter:brightness(.92)} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "description": "Set an exact hit point value.",
+      "refersTo": "button-outline",
+      "html": "<button type=\"button\" class=\"ds-ui\">Set HP</button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{min-height:39px;padding:0 15px;white-space:nowrap;font-size:.96rem;border:1px solid var(--edge,#39383b);background-color:var(--raised,#222329)}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);border-color:var(--ring,#b3874a);background-color:color-mix(in srgb,var(--gold,#e7bc76) 7%,var(--panel,#1a1b20))} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Add combatant",
+      "kind": "button",
+      "description": "Open the bestiary.",
+      "refersTo": "button-accent",
+      "html": "<button type=\"button\" class=\"ds-ui\"><svg aria-hidden=\"true\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.75\"><path d=\"M5 12h14\" /><path d=\"M12 5v14\" /></svg> Add combatant</button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{min-height:39px;padding:0 15px;white-space:nowrap;font-size:.96rem;border:1px solid var(--edge,#39383b);background-color:var(--raised,#222329)}.ds-ui{color:var(--gold,#e7bc76);border-color:var(--ring,#b3874a);background-color:color-mix(in srgb,var(--gold,#e7bc76) 7%,var(--panel,#1a1b20))}.ds-ui:enabled:hover{background-color:color-mix(in srgb,var(--gold,#e7bc76) 17%,var(--panel,#1a1b20))} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Damage",
+      "kind": "button",
+      "description": "Subtract hit points.",
+      "refersTo": "button-harm",
+      "html": "<button type=\"button\" class=\"ds-ui\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.75\"><path d=\"m11 19-6-6\" /><path d=\"m5 21-2-2\" /><path d=\"m8 16-4 4\" /><path d=\"M9.5 17.5 20.414 6.586A2 2 0 0 0 21 5.172V3h-2.172a2 2 0 0 0-1.414.586L6.5 14.5\" /></svg> Damage</button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{min-height:39px;padding:0 15px;white-space:nowrap;font-size:.96rem;border:1px solid var(--edge,#39383b);background-color:var(--raised,#222329)}.ds-ui{background:#99342f;color:#fff8f6;border-color:#b65843}.ds-ui:enabled:hover{background:#82231e} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Heal",
+      "kind": "button",
+      "description": "Restore hit points.",
+      "refersTo": "button-heal",
+      "html": "<button type=\"button\" class=\"ds-ui\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.75\"><path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" /></svg> Heal</button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{min-height:39px;padding:0 15px;white-space:nowrap;font-size:.96rem;border:1px solid var(--edge,#39383b);background-color:var(--raised,#222329)}.ds-ui{background:#206144;color:#f5fff7;border-color:#50876b}.ds-ui:enabled:hover{background:#125238} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "description": "Edit a combatant name.",
+      "refersTo": "field",
+      "html": "<label class=\"ds-field\">Name<input class=\"ds-ui\" value=\"Goblin\"></label>",
+      "css": ".ds-field{font:.96rem/1.4 Source,system-ui,sans-serif;color:var(--muted,#b9b5b1)}.ds-ui{display:block;margin-top:5px;font:1rem/1.4 Source,system-ui,sans-serif;background:var(--well,#141519);border:1px solid var(--edge,#39383b);color:var(--ink,#f4efe7);padding:9px 11px;border-radius:7px;min-height:42px;width:100%;box-sizing:border-box;caret-color:var(--gold,#e7bc76)} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px}"
+    },
+    {
+      "name": "Sheet tabs",
+      "kind": "nav",
+      "description": "Show the selected section of a creature sheet.",
+      "refersTo": "tabs",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-ui\" aria-pressed=\"true\">Actions</button><button class=\"ds-ui\" aria-pressed=\"false\">Traits &amp; stats</button></div>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-tabs{display:flex;gap:24px;border-bottom:1px solid var(--edge,#39383b)}.ds-ui{color:var(--muted,#b9b5b1);padding:14px 1px;border-radius:0;font-weight:600}.ds-ui[aria-pressed=true]{color:var(--gold,#e7bc76);border-bottom:2px solid} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    },
+    {
+      "name": "Condition",
+      "kind": "chip",
+      "description": "Pair a condition with its icon.",
+      "refersTo": "condition",
+      "html": "<span class=\"ds-tag\"><svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"1.75\"><circle cx=\"12\" cy=\"12\" r=\"3\" /><path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /><path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /></svg> Concentrating</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;gap:5px;font:550 .83rem/1.1 Source,system-ui,sans-serif;color:var(--violet,#c6a5f8);border-radius:6px;padding:5px 8px;background:color-mix(in srgb,currentColor 11%,transparent)}"
+    },
+    {
+      "name": "Initiative panel",
+      "kind": "card",
+      "description": "Frame the roster and its toolbar.",
+      "refersTo": "panel",
+      "html": "<section class=\"ds-panel\"><h2>Initiative</h2></section>",
+      "css": ".ds-panel{border:1px solid var(--edge,#39383b);border-radius:13px;background:var(--panel,#1a1b20);color:var(--ink,#f4efe7);padding:17px 22px}.ds-panel h2{font:600 1.8rem/1.15 var(--serif,Alegreya,Georgia,serif);letter-spacing:-.015em;margin:0} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px}"
+    },
+    {
+      "name": "Hit points",
+      "kind": "button",
+      "description": "Open the hit point editor.",
+      "refersTo": "health",
+      "html": "<button class=\"ds-ui\"><span>12 <em>/ 20</em></span><span class=\"ds-bar\"><i></i></span></button>",
+      "css": ".ds-ui{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;border:0;background:none;color:var(--ink,#f4efe7);font:550 1rem/1.15 Source,system-ui,sans-serif;padding:0;border-radius:7px;transition:background-color .15s,border-color .15s,color .15s}.ds-ui:enabled:hover{color:var(--gold,#e7bc76);background-color:var(--hover,#ffffff09)}.ds-ui{width:100%;flex-direction:column;gap:7px;padding:9px 6px;line-height:1;font-variant-numeric:tabular-nums}.ds-ui em{font:450 .9rem/1 Source,system-ui,sans-serif;color:var(--muted,#b9b5b1)}.ds-bar{display:block;width:100%;max-width:118px;height:6px;background:var(--faint,#303034);border-radius:5px}.ds-bar i{display:block;width:60%;height:100%;border-radius:inherit;background:var(--emerald,#6dbc93)} .ds-ui:focus-visible{outline:2px solid var(--gold,#e7bc76);outline-offset:2px} .ds-ui:disabled{opacity:.45;cursor:default} @media(prefers-reduced-motion:reduce){.ds-ui{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Painted Party Roster",
+    "overview": "A painted landscape sets the scene. Each face appears in a small circular frame so the DM can pick out a creature quickly as the order changes.\n\nThe roster keeps numbers in stable columns. The player display gives the current character room for a large portrait and name, with a shorter list alongside.",
+    "keyCharacteristics": [
+      "Painted scenes and ringed portraits",
+      "Aligned values and editable rows",
+      "Bronze borders and gold turn indicators"
+    ],
+    "rules": [
+      {
+        "name": "The Active Turn Rule",
+        "body": "Give the current turn a tinted row, a bronze border and a chevron. Inspecting another creature highlights its name and portrait while the turn stays put.",
+        "section": "colors"
+      },
+      {
+        "name": "The Aligned Numbers Rule",
+        "body": "Keep tabular numerals in editable values so a change of initiative or hit points preserves column alignment.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep the numeric health display visible alongside the bar.",
+      "Do keep the active turn visible when inspecting someone else."
+    ],
+    "donts": [
+      "Don't use color alone to identify a condition.",
+      "Don't expose private creature details on the player display."
+    ]
+  }
+}

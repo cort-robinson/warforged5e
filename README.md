@@ -43,27 +43,30 @@
 
 ## :dart: About ##
 
-Warforged5e is a tool made for dungeon masters, by dungeon masters. Starting is as easy as pulling it up, with no complicated organization trees or button combos. If you want to speed up the logistics of your table so your players can get to slaying the monsters, wooing the damsels, and saving the kingdom (or murderhoboing, whichever is their fancy) then Warfoged5e is what you’re looking for.
+Warforged5e is a tool made for dungeon masters, by dungeon masters. Starting is as easy as pulling it up, with no complicated organization trees or button combos. If you want to speed up the logistics of your table so your players can get to slaying the monsters, wooing the damsels, and saving the kingdom (or murderhoboing, whichever is their fancy) then Warforged5e is what you’re looking for.
 
-Wizards of the Coast provide wonderful support for their games with manuals, guides, and supplementary materials seemingly falling from the sky… for a price. Even if the dungeon master acquires all of this material it can be difficult to pull it all together to build a coherent encounter. With Warforged5e, this presents no issue, as all official monsters are present in a simple, alphabetical list, ready to be brought forth to end the career of your prospective heroes. Once the battle is started, the basic stats for these monsters are at your fingertips, so no need to flip through the source books or look them up on the wiki.
+## :sparkles: Run a fight ##
 
-"Roll for initiative!" - A classic turn of phrase for the dungeon master to announce combat, but instead of heralding a bout of heart pumping action, generally it announces a break as the dungeon master rolls initiative for all of his monsters and creates a turn order so his player can slot in. With Warforged5e, this ten minute or so chore becomes as simple as a few easy clicks!
+The first visit opens **Emberfall Keep**, a playable sample. Select the encounter name to start a blank fight, change scenery, rename, duplicate or switch encounters. Choose **Add combatant** for a searchable bestiary, your own characters or a reusable party.
 
-<img src="assets/images/demo_screenshot.png" alt="Warforged5e Screenshot" />
+- **Start combat** rolls missing initiative scores. You can also roll all combatants or just enemies. Ties use Dexterity. Click any initiative score to override it.
+- Select a portrait to inspect without changing turns. Roll a stat or attack, or pick a quick die. Use **Apply** on a roll or click a health bar to deal damage or heal.
+- The turn order skips enemies at zero HP. Heroes keep their turns for death saves. Use the row menu for visibility, duplicate, edit, removal and manual turns.
+- **Player view** opens a second window for a projector or screen share. Share only that window. It shows the scene, round, visible names and portraits, turn and broad health states. It does not include precise stats or notes. Check **Add hidden from players** before adding reinforcements.
+- **Parties** saves current party members at full health, with their stats and notes. Conditions and initiative reset when a party is saved.
+- Press **N** to advance, **U** to undo, **A** to add and **D** for a custom roll. The log keeps the last 200 entries. Undo keeps up to 40 encounter changes until reload or switching fights.
 
-## :sparkles: Features ##
+Encounters and parties live in this browser on this origin. Use one DM tab. Clearing site data removes saved sessions. The second display works with the DM window open on the same device.
 
-:heavy_check_mark: Automated Initiative Rolls;\
-:heavy_check_mark: Easy Statblock Reference;\
-:heavy_check_mark: Manual Stat Overrides;
+![The encounter tracker](assets/images/encounter.webp)
 
-## :rocket: Technologies ##
+## :rocket: Local development ##
 
-The following tools were used in this project:
+Serve the repository as static files with JavaScript modules. For example, run `python -m http.server 8080 --bind 127.0.0.1` and open [the local tracker](http://127.0.0.1:8080/). No build, account or API key is required. With Node.js 22 or later, run `node --test` for combat and bestiary checks.
 
-- [dnd5eapi.co](http://dnd5eapi.co/)
-- [Skeleton](https://nodejs.org/en/)
-- [jQuery](https://jquery.com/)
+The service worker caches the tracker and 334 SRD monster entries on localhost or HTTPS after the first successful installation. Bump the cache name in `pwabuilder-sw.js` when changing cached assets. Close all app windows to activate an updated worker. During development, use the browser's service worker bypass for fresh assets.
+
+See [credits and data sources](NOTICE.md). The original [screenshot](assets/images/demo_screenshot.png) is preserved.
 
 ## About the Authors ##
 
