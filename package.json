@@ -1,0 +1,6 @@
+{
+  "name": "warforged5e",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
